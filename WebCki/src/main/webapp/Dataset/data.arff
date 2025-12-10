@@ -1,0 +1,40 @@
+@relation football_faq
+
+@attribute length numeric
+@attribute word_count numeric
+@attribute contains_premier_league {yes, no}
+@attribute contains_database {yes, no}
+@attribute contains_other_league {yes, no}
+@attribute class {0, 1, 2}
+
+@data
+5, 20, yes, no, no, 0
+8, 25, yes, yes, no, 1
+6, 22, no, no, yes, 2
+7, 19, yes, no, yes, 0
+4, 18, no, yes, no, 1
+10, 30, yes, yes, yes, 0
+9, 28, no, yes, no, 1
+6, 23, yes, no, yes, 2
+11, 35, yes, yes, no, 0
+5, 21, no, no, yes, 2
+8, 26, yes, yes, yes, 1
+7, 24, no, yes, yes, 2
+9, 29, yes, no, yes, 0
+12, 32, yes, yes, no, 0
+6, 20, no, no, yes, 2
+10, 27, yes, yes, yes, 0
+8, 23, no, no, yes, 1
+7, 25, yes, no, yes, 0
+5, 19, no, yes, yes, 2
+9, 30, yes, yes, no, 0
+10, 28, no, no, yes, 1
+11, 34, yes, yes, yes, 0
+7, 22, yes, no, no, 0
+8, 24, no, yes, no, 1
+6, 21, yes, yes, no, 0
+9, 29, no, yes, yes, 2
+6, 20, yes, no, no, 1
+7, 25, no, yes, no, 2
+8, 27, yes, yes, yes, 0
+5, 19, no, yes, no, 1
